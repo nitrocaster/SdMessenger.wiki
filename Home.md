@@ -14,3 +14,6 @@
 10. client -> server: login details (`ClAuthRespond`)
 11. server: authenticate client (check login details, banlist, etc)
 12. server -> client: connection result (`SvAuthResult`)
+
+## File transfer
+* XXX nitrocaster: todo
