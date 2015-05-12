@@ -20,8 +20,8 @@
 2. sv -> cl2: routed request (`SvFileTransferRequest`)
 3. cl2 -> sv: accept \[blocksize\] / reject transfer (`ClFileTransferRespond`)
 4. sv: select block size, initialize file transfer session
-5. sv -> cl1: [session info] (`SvFileTransferResult`)
-6. cl1 -> sv: [sid + data] (`CsFileTransferData`)
+5. sv -> cl1: \[session info\] (`SvFileTransferResult`)
+6. cl1 -> sv: \[sid + data\] (`CsFileTransferData`)
 7. sv: update session info
 8. sv -> cl2: routed message (`CsFileTransferData`)
 9. cl2: verify checksum of received file
