@@ -1,6 +1,6 @@
 ## Connection & authentication
 * session key: used for symmetric encryption (generic traffic)
-* private/public keys: used for asymmetric encryption (session key transfer)
+* private/public keys: used for public key encryption (session key transfer)
 
 1. cl -> sv: connect
 2. sv: perform connection precheck, accept connection, create client and assign id
